@@ -6,7 +6,7 @@ namespace HotelBookingSystem.Domain.Entities.Bookings;
 
 public class Booking
 {
-    public Guid Id { get; set; }
+    public Guid Id { get; set; } 
     public Guid GuestId { get; set; }
     public Guid HotelId { get; set; }
     public DateOnly CheckInDate { get; set; }
